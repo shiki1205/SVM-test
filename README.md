@@ -42,3 +42,10 @@ python train.py predict --image dataset/test/1/example.jpg
 ```
 python train.py predict --image dataset/test/1/example.jpg
 ```
+
+
+
+
+
+
+https://bhpan.buaa.edu.cn/link/AA09444BE95A2442329612B90712AACBA4
